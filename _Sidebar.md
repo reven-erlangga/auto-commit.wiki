@@ -7,7 +7,6 @@
       * [Crontab](Documentation-(EN)#crontab)
     * [Other](Documentation-(EN)#other)
       * [FAQ](Documentation-(EN)#faq)
-  * [Blog]()
 
 * Wiki (INDONESIA)
   * [Dokumentasi](Dokumentasi-(IN))
@@ -18,4 +17,3 @@
       * [Crontab](Dokumentasi-(IN)#crontab)
     * [Lainnya](Dokumentasi-(IN)#lainnya)
       * [FAQ](Dokumentasi-(IN)#faq)
-  * [Blog]()
