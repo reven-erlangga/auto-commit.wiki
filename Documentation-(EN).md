@@ -1,3 +1,6 @@
+# Install and configuration
+## Prepare
+
 ## Installation
 - Create your own repository.
 - Copy some file to your repo :
@@ -10,3 +13,9 @@
 - Insert your name secret (required) and paste your personal token in secret (required) then hit Add secret to add your secret.
 - Consider to support me, at least hit the 🌟 button
 >Just for your information, the shortest interval you can [trigger event](https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows#schedule) workflows is once every 5 minutes and there is no guarantee that the workflow will run exactly at that time [(Check this out)](https://github.com/orgs/community/discussions/27130). Iam recommend to your create crontab to running at different times to make sure your script is running.
+
+# Configuration
+## Crontab
+
+# Other
+## FAQ
