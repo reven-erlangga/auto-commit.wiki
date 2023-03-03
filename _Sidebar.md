@@ -11,11 +11,11 @@
 
 * Wiki (INDONESIA)
   * [Dokumentasi](Dokumentasi-(IN))
-    * Instalasi dan konfigurasi
+    * [Instalasi dan konfigurasi](Dokumentasi-(IN)#instalasi-dan-konfigurasi)
       * [Persiapan](Dokumentasi-(IN)#persiapan)
       * [Instalasi](Dokumentasi-(IN)#instalasi)
-    * Konfigurasi
+    * [Konfigurasi](Dokumentasi-(IN)#konfigurasi)
       * [Crontab](Dokumentasi-(IN)#crontab)
-    * Lainnya
+    * [Lainnya](Dokumentasi-(IN)#lainnya)
       * [FAQ](Dokumentasi-(IN)#faq)
   * [Blog]()
