@@ -1,10 +1,21 @@
-* Wiki(EN)
+* Wiki (EN)
   * [Documentation](Documentation-(EN))
-    * Install and update
+    * Install and configuration
       * [Prepare](Documentation-(EN)#prepare)
       * [Installation](Documentation-(EN)#installation)
     * Configuration
       * [Crontab](Documentation-(EN)#configure-crontab)
     * Other
       * [FAQ](Documentation-(EN)#faq)
+  * [Blog]()
+
+* Wiki (IN)
+  * [Dokumentasi](Dokumentasi-(IN))
+    * Instalasi dan konfigurasi
+      * [Persiapan](Dokumentasi-(IN)#persiapan)
+      * [Instalasi](Dokumentasi-(IN)#instalasi)
+    * Konfigurasi
+      * [Crontab](Dokumentasi-(IN)#crontab)
+    * Lainnya
+      * [FAQ](Dokumentasi-(IN)#faq)
   * [Blog]()
