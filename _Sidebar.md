@@ -4,7 +4,7 @@
       * [Prepare](Documentation-(EN)#prepare)
       * [Installation](Documentation-(EN)#installation)
     * [Configuration](Documentation-(EN)#configuration)
-      * [Crontab](Documentation-(EN)#configure-crontab)
+      * [Crontab](Documentation-(EN)#crontab)
     * [Other](Documentation-(EN)#other)
       * [FAQ](Documentation-(EN)#faq)
   * [Blog]()
