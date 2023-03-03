@@ -1,4 +1,4 @@
-* Wiki (EN)
+* Wiki (ENGLISH)
   * [Documentation](Documentation-(EN))
     * Install and configuration
       * [Prepare](Documentation-(EN)#prepare)
@@ -9,7 +9,7 @@
       * [FAQ](Documentation-(EN)#faq)
   * [Blog]()
 
-* Wiki (IN)
+* Wiki (INDONESIA)
   * [Dokumentasi](Dokumentasi-(IN))
     * Instalasi dan konfigurasi
       * [Persiapan](Dokumentasi-(IN)#persiapan)
