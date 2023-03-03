@@ -1,5 +1,6 @@
 # Install and configuration
 ## Prepare
+- [Github Action](https://github.com/features/actions)
 
 ## Installation
 - Create your own repository.
@@ -16,6 +17,32 @@
 
 # Configuration
 ## Crontab
+Cron is the most useful utility in a Linux or UNIX-like operating system that allows running commands or scripts on a given schedule without any user intervention. It is mostly used for automating many jobs like running scheduled backups, system maintenance, and other.
+
+### Basics Cron Job
+This code is basic crontab to running schedule every minutes.
+`* * * * *`
+
+From the left:
+| Command | Description |
+| --- | --- |
+First * | Minutes (0-59)
+Second * | Hours (0-23)
+Third * | Day of the month (1-31)
+Fourth * | Month of year (1-12)
+Fifth * | Day of the week (0-6, Sunday to Saturday)
+
+To specify multiple values in a field, use the following operator symbols:
+| Command | Description |
+| --- | --- |
+Asterisk (*) | To specify all possible values for a field
+Dash (-) | To specify a range of values
+The comma (,) | To specify a list of values
+Separator (/) | To specify a step value
+
+You can make crontan easily using [Crontab Guru](https://crontab.guru/)
 
 # Other
 ## FAQ
+Q: Is it always working ?
+A: Nope, cronjob not always working, your job schedule event can be delayed during periods of high loads of GitHub Actions workflow runs.
